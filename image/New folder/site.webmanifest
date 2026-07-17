@@ -1,0 +1,22 @@
+{
+  "name": "Raghuvarman Portfolio",
+  "short_name": "Raghuvarman",
+  "description": "Official portfolio of Raghuvarman, a Frontend Specialist, 3D Artist, and Web Developer.",
+  "icons": [
+    {
+      "src": "/image/New folder/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/image/New folder/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#11c046",
+  "background_color": "#000000",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait"
+}
